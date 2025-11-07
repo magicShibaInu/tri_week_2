@@ -1,0 +1,11 @@
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+A=0, B=0, Cin=0 |Sum=0, Cout=0
+A=0, B=0, Cin=1 |Sum=1, Cout=0
+A=0, B=1, Cin=0 |Sum=1, Cout=0
+A=0, B=1, Cin=1 |Sum=0, Cout=1
+A=1, B=0, Cin=0 |Sum=1, Cout=0
+A=1, B=0, Cin=1 |Sum=0, Cout=1
+A=1, B=1, Cin=0 |Sum=0, Cout=1
+A=1, B=1, Cin=1 |Sum=1, Cout=1
+$finish called at time : 80 ns : File "D:/soft_new/Vivado/homework/tri_week_2/tri_week_2.srcs/sim_1/new/testbench.v" Line 42
